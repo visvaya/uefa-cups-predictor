@@ -6,6 +6,8 @@ reviews:
   poem: false
   commit_status: true
   fail_commit_status: true
+  # No "Review skipped" comment on every pull request; the check still reports the result.
+  review_status: false
   auto_review:
     # Reviews only on request (`@coderabbitai review`), for key pull requests; the check then ends skipped.
     enabled: false
